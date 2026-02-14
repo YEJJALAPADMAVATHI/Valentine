@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="hearts-container"></div>
+
+    <section id="landing" class="landing">
+        <div class="landing-content">
+            <h1 class="fade-in">Happy Valentine's Day ❤️</h1>
+            <p class="subtitle fade-in-delay">The World Feels Off Without You.</p>
+            <button class="enter-btn fade-in-delay-2" onclick="enterSite()">Enter</button>
+        </div>
+    </section>
+
+    <div id="mainContent" class="main-content hidden">
+        <div class="music-control">
+            <button id="musicToggle" onclick="toggleMusic()">🎵 Play Music</button>
+        </div>
+
+        <section class="hero">
+            <h2 class="glow-text">Our Love Story</h2>
+            <p class="hero-subtitle">Chennai ✈️ Visakhapatnam - Distance means nothing when you mean everything</p>
+        </section>
+
+        <section class="anime-quote-section">
+            <div class="quote-card" id="quoteCard">
+                <p class="quote-text" id="quoteText"></p>
+                <button class="next-quote-btn" onclick="nextQuote()">➡️ Next Quote</button>
+            </div>
+        </section>
+
+        <section class="confession-section">
+            <h3>Our Confessions 💌</h3>
+            <div class="confession-container">
+                <div class="confession-card his-confession">
+                    <div class="confession-header">
+                        <span class="confession-emoji">💖</span>
+                        <h4>His Confession - November 14, 2023</h4>
+                    </div>
+                    <div class="confession-text">
+                        <p>"Darling you are special. You are one of the few who proved my predictions wrong. I was
+                            shocked on the 1st day but on the 3rd you asked me if I had feelings. I was confused. I
+                            thought for long time. Do I have feelings? Not love but just any feelings.</p>
+                        <p>Then I studied you. I liked your personality. I liked the way you view things. I almost
+                            stalked you. But then I realised, am I worthy? You got better opportunities. But you
+                            rejected them. I thought I was being naive. I was hoping you would leave me if I delayed
+                            enough.</p>
+                        <p>But I started catching feelings. Even then I tried to step back. What if I lose my feelings?
+                            I was overthinking. But your surprises gave me new imagination. I thought I mastered reading
+                            people. But you my darling sure are not human.</p>
+                        <p>I stopped reading you. I was hoping for your surprises. I liked you more and more. Now I
+                            can't stay without you. I see your pictures every day. But I am still making you wait. Thank
+                            you for your patience. But you sure choose a unique person."</p>
+                    </div>
+                </div>
+                <div class="confession-card her-confession">
+                    <div class="confession-header">
+                        <span class="confession-emoji">💖</span>
+                        <h4>Her Response</h4>
+                    </div>
+                    <div class="confession-text">
+                        <p>"Thank you so much... 😍😍😍... I didn't expected... this from you... 🤩🤩 even I heard my
+                            heart beat for a secs... 💓</p>
+                        <p>Even I too don't know... how much time we'll be holding this relationship... but remember one
+                            thing... trust me... I'll never break your heart... understand me... the way I'm... that's
+                            it... 🤗🤗</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="love-counter">
+            <h3>Days Together ⏰</h3>
+            <div class="counter-display">
+                <div class="counter-item" style="animation-delay: 0s;">
+                    <span id="days" class="counter-number">0</span>
+                    <span class="counter-label">Days</span>
+                </div>
+                <div class="counter-item" style="animation-delay: 0.2s;">
+                    <span id="hours" class="counter-number">0</span>
+                    <span class="counter-label">Hours</span>
+                </div>
+                <div class="counter-item" style="animation-delay: 0.4s;">
+                    <span id="minutes" class="counter-number">0</span>
+                    <span class="counter-label">Minutes</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h3>Our Memories 💕</h3>
+            <div class="gallery-grid">
+                <div class="polaroid">
+                    <img src="image1.jpeg" alt="Memory 1">
+                    <p class="polaroid-caption">First moment</p>
+                </div>
+                <div class="polaroid">
+                    <img src="image2.jpeg" alt="Memory 2">
+                    <p class="polaroid-caption">Beautiful day</p>
+                </div>
+                <div class="polaroid">
+                    <img src="image3.jpeg" alt="Memory 3">
+                    <p class="polaroid-caption">Together forever</p>
+                </div>
+                <div class="polaroid">
+                    <img src="image4.jpeg" alt="Memory 4">
+                    <p class="polaroid-caption">Perfect moment</p>
+                </div>
+                <div class="polaroid">
+                    <img src="image5.jpeg" alt="Memory 5">
+                    <p class="polaroid-caption">Sweet memories</p>
+                </div>
+        </section>
+
+        <section class="reasons-section">
+            <h3>Why I Love You 💝</h3>
+            <div class="reasons-grid">
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">Your calm presence is my safe haven</div>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">Your patience with me means everything</div>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">How you respect and understand me deeply</div>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">I love watching you enjoy your anime world</div>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">How emotionally connected we are</div>
+                    </div>
+                </div>
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <svg class="heart-svg" viewBox="0 0 32 29.6">
+                                <path
+                                    d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z" />
+                            </svg>
+                        </div>
+                        <div class="card-back">You're my player 2 in this game of life</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz-section">
+            <h3>How Well Do You Know Me? 🎮</h3>
+            <div class="quiz-container">
+                <div id="quizContent">
+                    <div class="quiz-question">
+                        <p id="question">Click Start to begin!</p>
+                        <div id="options" class="quiz-options"></div>
+                    </div>
+                    <button class="quiz-btn" onclick="startQuiz()">Start Quiz</button>
+                    <p id="quizScore" class="quiz-score"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="wish-jar-section">
+            <h3>Wish Jar 🏺</h3>
+            <div class="jar-container" onclick="releaseWish()">
+                <div class="jar">✨</div>
+                <p class="jar-text">Click the jar to release a wish</p>
+            </div>
+            <div id="wishesContainer"></div>
+        </section>
+
+        <section class="countdown-section">
+            <h3>Next Special Date ⏳</h3>
+            <div class="countdown-display">
+                <div class="countdown-item">
+                    <span id="countDays" class="countdown-number">0</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="countHours" class="countdown-number">0</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="countMinutes" class="countdown-number">0</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-item">
+                    <span id="countSeconds" class="countdown-number">0</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+            <p class="countdown-event">Our Anniversary 💕</p>
+        </section>
+
+        <section class="heart-lock-section">
+            <h3>Unlock My Heart 🔐</h3>
+            <div class="lock-container" onclick="unlockHeart()">
+                <div id="lockIcon" class="lock-icon">🔒</div>
+                <div id="secretMessage" class="secret-message hidden">
+                    <p>You hold the key to my heart forever ❤️</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="voice-message-section">
+            <h3>A Message For You 🎤</h3>
+            <div class="voice-container">
+                <div class="voice-card">
+                    <p class="voice-text">💖 Listen to my heart 💖</p>
+                    <audio controls class="audio-player" id="voiceMessage">
+                        <source src="voice.mp4" type="audio/mp4">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+            </div>
+        </section>
+
+        <section class="surprise-section">
+            <button class="surprise-btn" onclick="showSurprise()">Click for Surprise 💌</button>
+            <div id="surpriseMessage" class="surprise-message hidden">
+                <div class="message-card">
+                    <h3>To My Favorite Person ❤️</h3>
+                    <p>Ee letter Ekada nunchi start cheyalo teliyatledu kani rayakapothe naaku inka kashtam ga undi.
+                        Manam iddaram ippudu sarriga matladukovatledu ani naaku telusu. Manam emadhya distance vachindi
+                        ani kuda telusu. Daani gurinchi nenu daily alochistune untanu.</p>
+                    <p>Nenu anavasaranga chala sarlu neemeeda kopam chupinchanu. Konni sarlu reason lekunda kuda react
+                        ayya. Daaniki nenu nijanga sorry. Nuvvu maatram eppudu chala patience tho, chala jagrathaga,
+                        caring ga nannu chusevadu. Nenu entha ibbandi pettina kuda nannu vadileseyaledu. Ninnu artham
+                        chesukovali ani try chesav. Kani nenu madhya lo matladadam manesi inka ninnu hurt chesanu. Adi
+                        naa biggest mistake.</p>
+                    <p>Kani oka nijam cheptanu… Nenu silent ga unna, endukante naku na life kanipinchatledu oka
+                        independent ammai ki antha kolpoyi emcheyalo ardamkani situation lo undipoyindi kopam tho unna,
+                        matladakapoyina… na manasulo ninnu miss avvadanam maatram apaledu.</p>
+                    <p>Enni fights vachina, enni misunderstandings unna… nuvvu naaku istam. Nijanga istam. Ninnu vidichi
+                        nenu undalenu. Nuvvu lekunda na life lo oka empty feeling untundi. Manam perfect couple kaadu…
+                        kani manam maname. Adi chalu naaku.</p>
+                    <p>Ee Valentine's Day ki nenu oka wish maatrame korukuntunna…</p>
+                    <p style="text-align: center; font-weight: 600; color: #FF6B9D;">💕 Manam malli manalage
+                        undali.<br>💕 Manam malli navvali.<br>💕 Manam malli close avvali.</p>
+                    <p>Nenu na kopam control cheyadaniki try chestanu. Yepudu nuvu marali ani chepinatu naku gurtu kani
+                        ala chepadam correct kadhu ani ardamaindi niku chepebadulu Nenu better avadaniki try chestanu.
+                        Endukante ninnu kolpovadam naaku possible kaadu. Entha jarigina… Nenu ninnu malli malli choose
+                        chestanu.</p>
+                    <p class="signature">Nee Darling (KD) 🤍💖</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="letter-section">
+            <h3>A Letter For You 💌</h3>
+            <div class="typewriter-container">
+                <p id="typewriter"></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ for you</p>
+        </footer>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
